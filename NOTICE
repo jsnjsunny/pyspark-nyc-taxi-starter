@@ -1,0 +1,12 @@
+The MIT license covers the original code, notebooks, and documentation in this
+repository.
+
+It does not cover the New York City Taxi and Limousine Commission files under
+data/samples/. Those remain subject to the City's terms. See docs/DATASETS.md.
+
+data/samples/taxi_zone_lookup.csv is a verbatim copy of the TLC taxi zone
+lookup table.
+
+data/samples/yellow_tripdata_2024-01_sample.parquet is a subset of the TLC
+yellow taxi trip file for January 2024. The subset rule is documented in
+docs/DATASETS.md and data/samples/SAMPLE_MANIFEST.json.

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Tests and type checkers
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark local scratch
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# Full TLC downloads are large. The small sample under data/samples is committed.
+data/cache/*
+!data/cache/.gitkeep
+data/output/*
+!data/output/.gitkeep
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store

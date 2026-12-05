@@ -1,0 +1,31 @@
+{
+  "built_on": "2026-12-05",
+  "pyspark_version_used_to_write": "4.3.0",
+  "source_url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet",
+  "source_page": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "source_bytes": 49961641,
+  "source_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+  "source_rows": 2964624,
+  "sample_file": "data/samples/yellow_tripdata_2024-01_sample.parquet",
+  "sample_rows": 11965,
+  "sample_bytes": 305911,
+  "sample_sha256": "2a668ff29fef087f44d2ffe1de04dedd1edf41cd56cb545a862f4e063001cc17",
+  "sample_modulus": 247,
+  "hash_columns": [
+    "tpep_pickup_datetime",
+    "tpep_dropoff_datetime",
+    "PULocationID",
+    "DOLocationID",
+    "fare_amount",
+    "trip_distance",
+    "total_amount",
+    "VendorID"
+  ],
+  "method_en": "Keep a row from yellow_tripdata_2024-01.parquet when pmod(xxhash64(string casts of hash_columns), 247) = 0. This is a fixed subset for practice, not a statistical sample design.",
+  "method_zh": "从 yellow_tripdata_2024-01.parquet 中保留指纹除以 247 余数为 0 的行。指纹是 xxhash64，输入是 hash_columns 里各列转成的字符串。这是固定的练习子集，不是为统计推断设计的抽样。",
+  "zone_lookup_file": "data/samples/taxi_zone_lookup.csv",
+  "zone_lookup_url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv",
+  "zone_lookup_bytes": 12331,
+  "zone_lookup_sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+  "zone_lookup_note": "Verbatim copy of the TLC taxi zone lookup table."
+}

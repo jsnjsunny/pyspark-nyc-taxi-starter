@@ -1,0 +1,4 @@
+# Keep the TLC lookup byte-for-byte (it uses Windows newlines).
+data/samples/taxi_zone_lookup.csv binary
+data/samples/*.parquet binary
+*.parquet binary
